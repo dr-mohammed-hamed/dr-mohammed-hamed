@@ -24,7 +24,7 @@
 
 ### منظومة «حِصْن» (Hisn Ecosystem)
 
-منظومة حماية رقمية متكاملة عبر الأنظمة، مصممة لحفظ الوقت والخصوصية دون تعطيل بيئة المطورين:
+منظومة حماية رقمية متكاملة عبر الأنظمة، مصممة لحفظ الوقت والخصوصية دون تعطيل بيئة المطورين — **[الموقع الرسمي: hisn.uk](https://hisn.uk)**.
 
 </div>
 
@@ -49,7 +49,7 @@ flowchart LR
 
 ### أدوات للمطورين
 
-* **[`android-studio-flash`](https://github.com/dr-mohammed-hamed/android-studio-flash)** (`TypeScript` · إضافة VS Code) — لبناء وتشغيل وتنقيح تطبيقات أندرويد متعددة الوحدات مباشرة من VS Code باستهلاك شبه معدوم للذاكرة، بدلاً من استنزاف الجهاز في Android Studio.
+* **[`android-studio-flash`](https://github.com/dr-mohammed-hamed/android-studio-flash)** (`TypeScript` · إضافة VS Code · **[أكثر من 17,500 تحميل على Open VSX](https://open-vsx.org/extension/dr-mohammed-hamed/android-studio-flash)**) — لبناء وتشغيل وتنقيح تطبيقات أندرويد متعددة الوحدات مباشرة من VS Code باستهلاك شبه معدوم للذاكرة، بدلاً من استنزاف الجهاز في Android Studio.
 
 ---
 
@@ -61,11 +61,18 @@ flowchart LR
 
 ---
 
-### الدعم والتواصل
+### التواصل والعمل المشترك
 
-استمرار البنية التحتية للمشاريع المفتوحة المصدر (خوادم التحديثات السحابية Cloudflare R2، وأجهزة الاختبار، والتطوير المستمر) جهد شخصي مستقل. الدعم المادي الاختياري يسهم في بقاء المنظومة مجانية للجميع — مع التوضيح أن «حِصْن» مشروع برمجي مفتوح المصدر يديره مطور فردي وليس جمعية خيرية أو مؤسسة تبرعات.
+متاح لبناء **الأنظمة البرمجية المخصصة متعددة المنصات** (تطبيقات أندرويد، أنظمة ويندوز `.NET`، أدوات المطورين، والبرمجيات التي تحترم الخصوصية) والاستشارات التقنية.
 
-* **قنوات الدعم الاختياري:** [PayPal](https://paypal.me/mh22887565) · [Ko-fi](https://ko-fi.com/dr_mohammed_hamed) · [InstaPay (داخل مصر)](https://ipn.eg/S/mh22887565/instapay/4zd31u)
-* **تصفح المشاريع:** [كافة المستودعات العامة](https://github.com/dr-mohammed-hamed?tab=repositories)
+* **الموقع الرسمي:** [hisn.uk](https://hisn.uk)
+* **البريد الإلكتروني:** [mh22887565@gmail.com](mailto:mh22887565@gmail.com)
+* **المشاريع:** [كافة المستودعات العامة](https://github.com/dr-mohammed-hamed?tab=repositories)
+
+<br/>
+
+<p>
+  <sub><strong>رعاية اختيارية للمصادر المفتوحة:</strong> استمرار منظومة «حِصْن» مجانية بلا إعلانات (خوادم Cloudflare R2 وأجهزة الاختبار والصيانة) جهد شخصي مستقل وليس جمعية خيرية. للدعم الاختياري: <a href="https://paypal.me/mh22887565">PayPal</a> · <a href="https://ko-fi.com/dr_mohammed_hamed">Ko-fi</a> · <a href="https://ipn.eg/S/mh22887565/instapay/4zd31u">InstaPay (مصر)</a>.</sub>
+</p>
 
 </div>

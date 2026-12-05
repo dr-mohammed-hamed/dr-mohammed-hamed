@@ -22,7 +22,7 @@ Instead of accepting that status quo, I turned to **independent systems building
 
 ### The Hisn Ecosystem (`منظومة حِصْن`)
 
-A multi-platform digital defense suite engineered to protect individuals and families without sacrificing privacy or developer workflows:
+A multi-platform digital defense suite engineered to protect individuals and families without sacrificing privacy or developer workflows — **[Official Website: hisn.uk](https://hisn.uk)**.
 
 ```mermaid
 flowchart LR
@@ -43,7 +43,7 @@ flowchart LR
 
 ### Developer Tooling
 
-* **[`android-studio-flash`](https://github.com/dr-mohammed-hamed/android-studio-flash)** (`TypeScript` · VS Code Extension) — Build, run, and debug multi-module Android apps directly inside VS Code with event-driven ADB monitoring, without burning RAM on Android Studio.
+* **[`android-studio-flash`](https://github.com/dr-mohammed-hamed/android-studio-flash)** (`TypeScript` · VS Code Extension · **[17,500+ downloads on Open VSX](https://open-vsx.org/extension/dr-mohammed-hamed/android-studio-flash)**) — Build, run, and debug multi-module Android apps directly inside VS Code with event-driven ADB monitoring, without burning RAM on Android Studio.
 
 ---
 
@@ -55,9 +55,16 @@ flowchart LR
 
 ---
 
-### Support & Connect
+### Work With Me & Contact
 
-Keeping open-source infrastructure running (Cloudflare R2 OTA updates, test devices, and continuous maintenance) is an independent effort. Voluntary sponsorship directly helps keep the Hisn Ecosystem free for everyone—note that Hisn is an independent open-source project by an individual developer, not a registered charity or NGO.
+Available for **custom cross-platform systems architecture** (Android, Windows `.NET`, developer tooling, and privacy-first local software) and technical consulting.
 
-* **Sponsorship:** [PayPal](https://paypal.me/mh22887565) · [Ko-fi](https://ko-fi.com/dr_mohammed_hamed) · [InstaPay (Egypt)](https://ipn.eg/S/mh22887565/instapay/4zd31u)
-* **Explore:** [All Public Repositories](https://github.com/dr-mohammed-hamed?tab=repositories)
+* **Website:** [hisn.uk](https://hisn.uk)
+* **Email:** [mh22887565@gmail.com](mailto:mh22887565@gmail.com)
+* **Repositories:** [All Public Projects](https://github.com/dr-mohammed-hamed?tab=repositories)
+
+<br/>
+
+<p>
+  <sub><strong>Optional Open-Source Sponsorship:</strong> Keeping the Hisn Ecosystem free and ad-free (Cloudflare R2 OTA updates, test devices, and maintenance) is an independent effort—not a charity or NGO. Voluntary support: <a href="https://paypal.me/mh22887565">PayPal</a> · <a href="https://ko-fi.com/dr_mohammed_hamed">Ko-fi</a> · <a href="https://ipn.eg/S/mh22887565/instapay/4zd31u">InstaPay (Egypt)</a>.</sub>
+</p>

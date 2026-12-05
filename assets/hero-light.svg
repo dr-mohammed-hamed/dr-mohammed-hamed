@@ -57,13 +57,13 @@
 
   <!-- Subtle Pillar Pills -->
   <g transform="translate(44, 160)">
-    <rect x="0" y="0" width="136" height="28" rx="14" fill="#EAECEF" stroke="#D0D7DE" stroke-width="1"/>
-    <text x="68" y="18" text-anchor="middle" fill="#1F2328" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Hisn Ecosystem</text>
+    <rect x="0" y="0" width="110" height="28" rx="14" fill="#EAECEF" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="55" y="18" text-anchor="middle" fill="#0969DA" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">hisn.uk</text>
 
-    <rect x="146" y="0" width="170" height="28" rx="14" fill="#EAECEF" stroke="#D0D7DE" stroke-width="1"/>
-    <text x="231" y="18" text-anchor="middle" fill="#1F2328" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Zero-Trust OS Defense</text>
+    <rect x="120" y="0" width="170" height="28" rx="14" fill="#EAECEF" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="205" y="18" text-anchor="middle" fill="#1F2328" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Zero-Trust OS Defense</text>
 
-    <rect x="326" y="0" width="156" height="28" rx="14" fill="#EAECEF" stroke="#D0D7DE" stroke-width="1"/>
-    <text x="404" y="18" text-anchor="middle" fill="#1F2328" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Free &amp; Open-Source</text>
+    <rect x="300" y="0" width="156" height="28" rx="14" fill="#EAECEF" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="378" y="18" text-anchor="middle" fill="#1F2328" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Free &amp; Open-Source</text>
   </g>
 </svg>
