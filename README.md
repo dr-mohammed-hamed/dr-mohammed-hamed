@@ -16,7 +16,7 @@
 
 I am a **physician** who witnessed firsthand how modern digital and pornographic addiction hijacks human focus, mental clarity, and family stability. Most tools built to fight it rely on fragile willpower, intrusive subscriptions, or cloud-based tracking that compromises user privacy.
 
-Instead of accepting that status quo, I turned to **independent systems building**—combining clinical behavioral science (*Urge Surfing* and intentional cognitive friction) with **zero-trust OS enforcement** and **100% on-device Edge AI**. Everything in my flagship ecosystem is **free, open-source, and ad-free**.
+Instead of accepting that status quo, I turned to **independent systems building**—combining clinical behavioral science (*Urge Surfing* and intentional cognitive friction) with **zero-trust OS-level enforcement** and **tamper-resistant filtering**. Everything in my flagship ecosystem is **free, open-source, and ad-free**.
 
 ---
 
@@ -26,7 +26,7 @@ A multi-platform digital defense suite engineered to protect individuals and fam
 
 ```mermaid
 flowchart LR
-    Core["Clinical Neuroscience & Zero-Trust Design"] --> Android["Hisn Android (hisn-nofap)<br/>Device Owner + On-Device Edge AI"]
+    Core["Clinical Neuroscience & Zero-Trust Design"] --> Android["Hisn Android (hisn-nofap)<br/>Device Owner + Behavioral Friction"]
     Core --> Windows["Hisn Windows (hisn-windows)<br/>.NET 10 + WFP / DNS Enforcement"]
     Core --> MobileComms["HisnGram Android (hisngram)<br/>Hardened Telegram Client"]
     Core --> DesktopComms["HisnGram Desktop (hisngram-desktop)<br/>Hardened WinUI Telegram Client"]
@@ -34,7 +34,7 @@ flowchart LR
 
 | Project | Platform & Stack | Focus |
 | :--- | :--- | :--- |
-| **[`hisn-nofap`](https://github.com/dr-mohammed-hamed/hisn-nofap)** | Android · `Kotlin` · `TFLite` · `ONNX` | Zero-Trust Device Owner enforcement, 100% on-device neural vision, and the *Waqfa* 90-second behavioral circuit breaker. |
+| **[`hisn-nofap`](https://github.com/dr-mohammed-hamed/hisn-nofap)** | Android · `Kotlin` · `Device Owner` | Zero-Trust Device Owner enforcement, encrypted DNS filtering, and the *Waqfa* 90-second behavioral circuit breaker. |
 | **[`hisn-windows`](https://github.com/dr-mohammed-hamed/hisn-windows)** | Windows 10/11 · `C#` · `.NET 10` · `WPF` | Tamper-resistant family safety, un-bypassable WFP/DNS filtering, and forensic auditing. |
 | **[`hisngram`](https://github.com/dr-mohammed-hamed/hisngram)** | Android · `Java` | Hardened, distraction-free Telegram Android client built for safe work and study. |
 | **[`hisngram-desktop`](https://github.com/dr-mohammed-hamed/hisngram-desktop)** | Windows · `C#` · `WinUI` | Hardened, distraction-free Telegram desktop client with zero tolerance for NSFW & scams. |
@@ -50,14 +50,14 @@ flowchart LR
 ### Engineering Principles
 
 1. **Neuroscience Over Willpower** — Respect the biology of impulsive cravings with paced breathing gates, delayed unlocks, and non-skippable friction.
-2. **Zero-Cloud Privacy by Default** — Visual inference and policy enforcement stay strictly on the user's hardware. Zero telemetry, zero remote screenshots.
+2. **Zero-Cloud Privacy by Default** — Policy enforcement and filtering stay strictly on the user's device. Zero telemetry, zero cloud tracking.
 3. **100% Free & Open-Source** — Built for real-world human impact, never locked behind paywalls or ads.
 
 ---
 
 ### Support & Connect
 
-Keeping open-source infrastructure running (Cloudflare R2 OTA updates, on-device AI testing hardware, and continuous maintenance) is an independent effort. Voluntary sponsorship directly helps keep the Hisn Ecosystem free for everyone—note that Hisn is an independent open-source project by an individual developer, not a registered charity or NGO.
+Keeping open-source infrastructure running (Cloudflare R2 OTA updates, test devices, and continuous maintenance) is an independent effort. Voluntary sponsorship directly helps keep the Hisn Ecosystem free for everyone—note that Hisn is an independent open-source project by an individual developer, not a registered charity or NGO.
 
 * **Sponsorship:** [PayPal](https://paypal.me/mh22887565) · [Ko-fi](https://ko-fi.com/dr_mohammed_hamed) · [InstaPay (Egypt)](https://ipn.eg/S/mh22887565/instapay/4zd31u)
 * **Explore:** [All Public Repositories](https://github.com/dr-mohammed-hamed?tab=repositories)
