@@ -1,0 +1,69 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dr. Mohammed Hamed — Physician and Independent Systems Builder">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <linearGradient id="accentLight" x1="680" y1="30" x2="850" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969DA"/>
+      <stop offset="100%" stop-color="#1A7F37"/>
+    </linearGradient>
+    <radialGradient id="glowLight" cx="765" cy="110" r="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A7F37" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="218" rx="16" fill="url(#bgLight)" stroke="#D0D7DE" stroke-width="1.5"/>
+  <circle cx="765" cy="110" r="110" fill="url(#glowLight)"/>
+
+  <!-- Subtle architectural grid lines on right -->
+  <g opacity="0.28" stroke="#D0D7DE" stroke-width="1">
+    <line x1="650" y1="1" x2="650" y2="219"/>
+    <line x1="725" y1="1" x2="725" y2="219"/>
+    <line x1="800" y1="1" x2="800" y2="219"/>
+    <line x1="610" y1="55" x2="899" y2="55"/>
+    <line x1="610" y1="110" x2="899" y2="110"/>
+    <line x1="610" y1="165" x2="899" y2="165"/>
+  </g>
+
+  <!-- Geometric Zero-Trust Shield & Neural Node Emblem -->
+  <g transform="translate(715, 48)">
+    <path d="M50 4L92 20V56C92 84.5 74.2 109.2 50 118C25.8 109.2 8 84.5 8 56V20L50 4Z" fill="#FFFFFF" fill-opacity="0.85" stroke="url(#accentLight)" stroke-width="2.5"/>
+    <path d="M50 18L78 29V55C78 75.5 66 93.4 50 100.5C34 93.4 22 75.5 22 55V29L50 18Z" stroke="#0969DA" stroke-opacity="0.35" stroke-width="1.5"/>
+    <!-- Neural nodes inside shield -->
+    <circle cx="50" cy="42" r="4" fill="#0969DA"/>
+    <circle cx="36" cy="64" r="3.5" fill="#1A7F37"/>
+    <circle cx="64" cy="64" r="3.5" fill="#1A7F37"/>
+    <circle cx="50" cy="78" r="3.5" fill="#1F2328"/>
+    <line x1="50" y1="42" x2="36" y2="64" stroke="#6E7781" stroke-width="1.4"/>
+    <line x1="50" y1="42" x2="64" y2="64" stroke="#6E7781" stroke-width="1.4"/>
+    <line x1="36" y1="64" x2="50" y2="78" stroke="#6E7781" stroke-width="1.4"/>
+    <line x1="64" y1="64" x2="50" y2="78" stroke="#6E7781" stroke-width="1.4"/>
+  </g>
+
+  <!-- Left Typography -->
+  <text x="44" y="54" fill="#1A7F37" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.8">
+    PHYSICIAN  •  INDEPENDENT SYSTEMS BUILDER
+  </text>
+
+  <text x="44" y="100" fill="#1F2328" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">
+    Dr. Mohammed Hamed
+  </text>
+
+  <text x="44" y="134" fill="#57606A" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">
+    Bridging clinical behavioral neuroscience and zero-trust software engineering.
+  </text>
+
+  <!-- Subtle Pillar Pills -->
+  <g transform="translate(44, 160)">
+    <rect x="0" y="0" width="142" height="28" rx="14" fill="#EAECEF" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="71" y="18" text-anchor="middle" fill="#1F2328" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Hisn Ecosystem</text>
+
+    <rect x="152" y="0" width="150" height="28" rx="14" fill="#EAECEF" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="227" y="18" text-anchor="middle" fill="#1F2328" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">100% On-Device AI</text>
+
+    <rect x="312" y="0" width="156" height="28" rx="14" fill="#EAECEF" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="390" y="18" text-anchor="middle" fill="#1F2328" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Free &amp; Open-Source</text>
+  </g>
+</svg>
