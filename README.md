@@ -43,7 +43,7 @@ flowchart LR
 
 ### Developer Tooling
 
-* **[`android-studio-flash`](https://github.com/dr-mohammed-hamed/android-studio-flash)** (`TypeScript` · VS Code Extension · **[17,500+ downloads on Open VSX](https://open-vsx.org/extension/dr-mohammed-hamed/android-studio-flash)**) — Build, run, and debug multi-module Android apps directly inside VS Code with event-driven ADB monitoring, without burning RAM on Android Studio.
+* **[`android-studio-flash`](https://github.com/dr-mohammed-hamed/android-studio-flash)** (`TypeScript` · VS Code Extension · **[18K downloads on Open VSX](https://open-vsx.org/extension/dr-mohammed-hamed/android-studio-flash)**) — Build, run, and debug multi-module Android apps directly inside VS Code with event-driven ADB monitoring, without burning RAM on Android Studio.
 
 ---
 

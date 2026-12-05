@@ -49,7 +49,7 @@ flowchart LR
 
 ### أدوات للمطورين
 
-* **[`android-studio-flash`](https://github.com/dr-mohammed-hamed/android-studio-flash)** (`TypeScript` · إضافة VS Code · **[أكثر من 17,500 تحميل على Open VSX](https://open-vsx.org/extension/dr-mohammed-hamed/android-studio-flash)**) — لبناء وتشغيل وتنقيح تطبيقات أندرويد متعددة الوحدات مباشرة من VS Code باستهلاك شبه معدوم للذاكرة، بدلاً من استنزاف الجهاز في Android Studio.
+* **[`android-studio-flash`](https://github.com/dr-mohammed-hamed/android-studio-flash)** (`TypeScript` · إضافة VS Code · **[18 ألف تحميل على Open VSX](https://open-vsx.org/extension/dr-mohammed-hamed/android-studio-flash)**) — لبناء وتشغيل وتنقيح تطبيقات أندرويد متعددة الوحدات مباشرة من VS Code باستهلاك شبه معدوم للذاكرة، بدلاً من استنزاف الجهاز في Android Studio.
 
 ---
 
